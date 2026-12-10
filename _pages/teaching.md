@@ -1,15 +1,29 @@
----
-layout: page
-permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
-nav: true
-nav_order: 6
-calendar: true
----
+Description Courses I have taught and assisted at Cornell University.
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+Layout page
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+Permalink /teaching/
 
-{% include courses.liquid %}
+Title teaching
+
+Nav true
+
+Nav_order 3
+
+Instructor of Record
+
+Cornell University · Aug 2025 – May 2026
+
+PSYCH 1140 — First-Year Writing Seminar The Mind in Revolt: Consciousness, Self and Society (Fall 2025, Spring 2026)
+
+Graduate Teaching Assistant
+
+Cornell University · Aug 2023 – May 2025
+
+PSYCH 2150 Psychology of Language — Spring 2025
+PSYCH 2750 Introduction to Personality — Fall 2024
+PSYCH 3140 Computational Psychology — Spring 2024
+PSYCH 2500 Statistics and Research Design — Fall 2023
+Writing Support
+
+Writing Tutor, English Language Support Office, Cornell University · Oct 2025 – present Generative AI writing tutoring; Write Together at Home program.
