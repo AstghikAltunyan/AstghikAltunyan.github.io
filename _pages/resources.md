@@ -4,7 +4,7 @@ permalink: /resources/
 title: resources
 description: Things I wish someone had handed me in my first year.
 nav: true
-nav_order: 3
+nav_order: 4
 ---
 
 **To first-year psychology PhD students:** I made all the mistakes so you don't have to 🙂 Here is my [unsolicited advice](#).
